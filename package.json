@@ -1,0 +1,38 @@
+{
+  "name": "sistema-aprobacion-artes",
+  "version": "1.0.0",
+  "description": "Sistema de seguimiento y aprobación de artes para clientes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "client": "cd frontend && npm start",
+    "dev:full": "concurrently \"npm run dev\" \"npm run client\"",
+    "install:all": "npm install && cd frontend && npm install",
+    "setup": "node scripts/setup.js",
+    "verificar": "node scripts/verificar-sistema.js",
+    "test:email": "node scripts/test-email.js",
+    "seed": "node scripts/seed-proformas.js"
+  },
+  "keywords": ["artes", "aprobacion", "seguimiento", "workflow"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "nodemailer": "^6.9.7",
+    "multer": "^1.4.5-lts.1",
+    "winston": "^3.11.0",
+    "bcrypt": "^5.1.1",
+    "jsonwebtoken": "^9.0.2",
+    "express-validator": "^7.0.1",
+    "node-cron": "^3.0.3",
+    "moment": "^2.29.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.2"
+  }
+}
